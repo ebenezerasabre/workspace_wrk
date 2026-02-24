@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="fill_imp_buffer"/>
+		<item value="main("/>
+		<item value="check_leads"/>
+		<item value="set_leads_pin_states"/>
+		<item value="electrodes"/>
+		<item value="timer_200ms"/>
+		<item value="trans_rnd_5min_cntr"/>
+		<item value="impedance_channel"/>
+		<item value="chnl_cntr"/>
+		<item value="timer200msFlag"/>
+		<item value="timer"/>
+		<item value="setup_mux"/>
+		<item value="ecg_mux"/>
+		<item value="fill_ecg_buffer"/>
+		<item value="exit_data"/>
+	</list>
+</section>

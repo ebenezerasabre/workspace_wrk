@@ -1,0 +1,18 @@
+16:55:21 **** Incremental Build of configuration Debug for project RTOS_PROG2X ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32G0B1xx '-DCMSIS_device_header=<stm32g0xx.h>' -c -I../Core/Inc -I../Drivers/STM32G0xx_HAL_Driver/Inc -I../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM0 -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "RTOS_PROG2X.elf" @"objects.list"   -mcpu=cortex-m0plus -T"/home/abubonyamin-admin/Desktop/RTOS_PROG2X-main/STM32G0B1RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTOS_PROG2X.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+/opt/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld: warning: RTOS_PROG2X.elf has a LOAD segment with RWX permissions
+Finished building target: RTOS_PROG2X.elf
+ 
+arm-none-eabi-size  RTOS_PROG2X.elf 
+arm-none-eabi-objdump -h -S RTOS_PROG2X.elf  > "RTOS_PROG2X.list"
+   text	   data	    bss	    dec	    hex	filename
+  28168	    104	   9000	  37272	   9198	RTOS_PROG2X.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTOS_PROG2X.list
+ 
+
+16:55:21 Build Finished. 0 errors, 1 warnings. (took 432ms)
+

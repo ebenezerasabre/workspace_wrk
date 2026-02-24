@@ -1,0 +1,8 @@
+jedec_id
+ecg_buff
+timer200msFlag
+currentState
+exit_data.ecg_buff
+times
+timesx
+exit_data.imp_buff

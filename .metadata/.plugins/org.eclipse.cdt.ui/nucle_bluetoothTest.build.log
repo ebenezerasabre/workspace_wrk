@@ -1,0 +1,10 @@
+16:43:09 **** Incremental Build of configuration Debug for project nucle_bluetoothTest ****
+make -j12 all 
+arm-none-eabi-size  nucle_bluetoothTest.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12116	     12	   1716	  13844	   3614	nucle_bluetoothTest.elf
+Finished building: default.size.stdout
+ 
+
+16:43:10 Build Finished. 0 errors, 0 warnings. (took 148ms)
+
